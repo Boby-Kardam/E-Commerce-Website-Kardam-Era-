@@ -20,7 +20,7 @@ function ProductList() {
     }
 
     const deleteProduct = async (id) => {
-        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com/${id}`,{
+        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com`,{
             method:"Delete"
         });
         result = await result.json();
@@ -32,7 +32,7 @@ function ProductList() {
     const searchHandle = async (event) => {
         let key = event.target.value;
         if(key){
-            let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com/${key}`);
+            let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com`);
             result = await result.json();
             if(result){
                setProducts(result);
