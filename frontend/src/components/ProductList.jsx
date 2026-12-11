@@ -10,7 +10,7 @@ function ProductList() {
     },[]);
 
     const getProducts = async() => {
-        let result = await fetch('http://localhost:5000/products',{
+        let result = await fetch('https://e-commerce-website-kardam-era.onrender.com',{
             headers: {
                 authorization: JSON.parse(localStorage.getItem('token'))
             }
