@@ -15,7 +15,7 @@ function UpdateProduct() {
     }, []);
 
     const getProductDetails = async () => {
-        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com/${params.id}`);
+        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com`);
         result = await result.json();
         setName(result.name);
         setPrice(result.price);
@@ -27,7 +27,7 @@ function UpdateProduct() {
         e.preventDefault();
         
         console.log(name, price, category, company);
-        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.coms/${params.id}`, {
+        let result = await fetch(`https://e-commerce-website-kardam-era.onrender.com`, {
             method: 'Put',
             body: JSON.stringify({ name, price, category, company }),
             headers: {
