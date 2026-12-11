@@ -15,7 +15,7 @@ function Login() {
 
   const handleLogin = async () => {
     console.log(email, password);
-    let result = await fetch("http://localhost:5000/login", {
+    let result = await fetch("https://e-commerce-website-kardam-era.onrender.com", {
       method: "post",
       body: JSON.stringify({ email, password }),
       headers: {
